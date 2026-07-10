@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             MRUDiabeticTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
